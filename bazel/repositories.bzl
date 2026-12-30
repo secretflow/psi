@@ -121,10 +121,10 @@ def _com_github_open_source_parsers_jsoncpp():
         http_archive,
         name = "com_github_open_source_parsers_jsoncpp",
         build_file = "//bazel:jsoncpp.BUILD",
-        strip_prefix = "jsoncpp-1.9.6",
-        sha256 = "f93b6dd7ce796b13d02c108bc9f79812245a82e577581c4c9aabe57075c90ea2",
+        strip_prefix = "jsoncpp-1.9.8",
+        sha256 = "51828cf3574281d2b79ec2a1c56a9e4c20cc1103711321ea96384cffb8d2d904",
         type = ".tar.gz",
         urls = [
-            "https://github.com/open-source-parsers/jsoncpp/archive/refs/tags/1.9.6.tar.gz",
+            "https://github.com/open-source-parsers/jsoncpp/archive/refs/tags/1.9.8.tar.gz",
         ],
     )
